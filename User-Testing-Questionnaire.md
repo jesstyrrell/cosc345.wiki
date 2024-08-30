@@ -1,5 +1,3 @@
-To develop a user testing questionnaire for your NLHE poker training application, you'll want to focus on gathering feedback that will help you improve the user experience, gameplay mechanics, and educational effectiveness. Here's a suggested structure for your questionnaire:
-
 ### 1. **Demographics**
    - What is your experience level with poker? (Beginner, Intermediate, Advanced)
    - How often do you play poker? (Rarely, Occasionally, Regularly)
