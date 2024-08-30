@@ -13,7 +13,6 @@
    - How would you rate the variety of game modes? (Very Satisfied, Satisfied, Neutral, Unsatisfied, Very Unsatisfied)
    - How challenging did you find the AI opponents? (Too Easy, Easy, Just Right, Difficult, Too Difficult)
    - Did the game modes (Training and Challenge) meet your expectations? (Yes/No) If no, please explain.
-   - How effective was the feedback provided after each game? (Very Effective, Effective, Neutral, Ineffective, Very Ineffective)
 
 ### 4. **Educational Resources**
    - How useful did you find the educational resources? (Very Useful, Useful, Neutral, Not Useful, Very Not Useful)
