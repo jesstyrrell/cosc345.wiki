@@ -1,5 +1,5 @@
 ### Are there any features you feel are missing from the application?
-- **Poker tutorial** - We have added a menu at the start of the 
+- **Poker tutorial** - We have added a menu at the start of the application for the poker guide and cheatsheet 
 - **Clear winner UI** - We have added text in the middle of the table confirming the winner of the hand 
 - **Inputting "1" on initial menu doesn't work"** - Added input handling for numeric inputs 
 
